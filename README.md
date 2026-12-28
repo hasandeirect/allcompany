@@ -1,0 +1,2 @@
+# allcompany
+Generated text files
